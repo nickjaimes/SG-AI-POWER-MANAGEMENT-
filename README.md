@@ -124,3 +124,18 @@ Created by Nicolas E. Santiago
 Safeway Guardian – Saitama, Japan – 2025
 Powered by ChatGPT
 
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `docs/`
+   - `POWER_MANAGEMENT_DESIGN.md`
+   - `INTEGRATION_WITH_SG_OS.md`
+   - `POWER_QNSF_INTEGRATION.md`
+2. `examples/`
+   - `power_management_demo.py`
+3. `gitignore`
+4. `power_management/`
+   - `__init__.py`
+   - `src/`
