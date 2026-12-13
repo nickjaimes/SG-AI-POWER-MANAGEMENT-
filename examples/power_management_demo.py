@@ -1,8 +1,4 @@
----
-
-## 1️⃣1️⃣ `examples/power_management_demo.py`
-
-```python
+# 1️⃣1️⃣ examples/power_management_demo.py
 """
 SG AI Power Management – Simple Simulation Demo
 Simulates varying load and shows controller decisions.
